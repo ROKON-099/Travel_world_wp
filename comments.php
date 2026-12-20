@@ -1,1 +1,0 @@
-<?php if(!defined('ABSPATH')||post_password_required())return; ?><section class="comments"><?php if(have_comments()): ?><h2><?php comments_number(); ?></h2><?php wp_list_comments();the_comments_pagination();endif;comment_form(); ?></section>

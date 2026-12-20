@@ -1,1 +1,0 @@
-<section class="container section"><h2><?php esc_html_e('Introductory section','common-figma-theme'); ?></h2><p><?php esc_html_e('Use this section for the content block shown in your design.','common-figma-theme'); ?></p></section>

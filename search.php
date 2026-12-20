@@ -1,1 +1,0 @@
-<?php get_header(); ?><div class="container py-5"><h1><?php printf(esc_html__('Search: %s','common-figma-theme'),esc_html(get_search_query())); ?></h1><?php if(have_posts()):while(have_posts()):the_post();cft_part('content/card');endwhile;the_posts_pagination();else:cft_part('content/empty');endif; ?></div><?php get_footer(); ?>

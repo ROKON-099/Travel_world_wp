@@ -1,0 +1,25 @@
+.features-section {
+    padding: 80px 0;
+}
+
+.feature-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.feature-title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.text-orange {
+    color: var(--color-btn-bg);
+}
+
+.feature-description {
+    line-height: 1.7;
+    margin-bottom: 30px;
+}

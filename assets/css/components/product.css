@@ -1,0 +1,41 @@
+
+.promo-banner-card {
+  
+    background: linear-gradient(135deg, #53db3a 0%, #d3e5d0 100%); 
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    min-height: 420px;
+    border: none;
+    z-index: 1;
+}
+
+
+.right-bottom-image-wrapper {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 220px; 
+    z-index: 2;
+}
+
+.img-base {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+.card-top-content {
+    position: relative;
+    z-index: 3;
+    max-width: 75%; 
+}
+
+.btn-area {
+position: relative;
+    z-index: 3;
+   background-color: white;
+   border-radius:10px;
+align-self: flex-start;
+}

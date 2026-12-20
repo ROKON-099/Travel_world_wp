@@ -1,1 +1,40 @@
-.site-header{border-bottom:1px solid var(--cft-border)}.header-wrap{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:20px}.brand{font-size:1.5rem;font-weight:800;color:var(--cft-primary)}.primary-menu ul{display:flex;gap:22px;list-style:none;padding:0;margin:0}.nav-toggle{display:none}
+/* Header & Navbar Styling */
+.site-header .navbar-nav .nav-link {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #212529;
+    transition: color 0.2s ease;
+}
+
+/* Active & Hover Menu Link (Orange) */
+.site-header .navbar-nav .current-menu-item > a,
+.site-header .navbar-nav .nav-link.active,
+.site-header .navbar-nav .nav-link:hover {
+    color: #faa935 !important;
+}
+
+/* Login Link */
+.site-header .btn-login {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+.site-header .btn-login:hover {
+    color: #faa935 !important;
+}
+
+/* Register Pill Button */
+.site-header .btn-register {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    background-color: #faa935;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+
+.site-header .btn-register:hover {
+    background-color: #e59420;
+    color: #ffffff;
+}

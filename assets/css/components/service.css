@@ -1,0 +1,54 @@
+.title{
+    text-align: center;
+    margin: 10px;
+}
+
+
+
+.service-section { 
+    background-color: #efebe3; 
+    padding: 60px 0; 
+} 
+
+.service-container { 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 20px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 15px;
+} 
+
+.service-card { 
+    flex: 1; 
+    background-color: #ffffff; 
+    border: 1px solid #e0e0e0; 
+    border-radius: 8px; 
+    padding: 30px 24px; 
+    
+    /* কন্টেন্ট এবং লোগো সেন্টারে নেওয়ার মূল কোড */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center; 
+} 
+
+.service-logo { 
+    height: auto; 
+    width: 60px; /* আপনার প্রয়োজন অনুযায়ী লোগোর সাইজ পরিবর্তন করতে পারেন */
+    margin-bottom: 20px; 
+    display: block;
+}
+
+.card-title {
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+    color: #333333;
+}
+
+.card-description {
+    color: #666666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}

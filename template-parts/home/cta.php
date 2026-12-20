@@ -1,1 +1,0 @@
-<section class="container section cta"><h2><?php esc_html_e('Call to action','common-figma-theme'); ?></h2><p><?php esc_html_e('Customize this section to match your Figma.','common-figma-theme'); ?></p><a class="btn btn-light" href="<?php echo esc_url(home_url('/contact/')); ?>"><?php esc_html_e('Contact us','common-figma-theme'); ?></a></section>

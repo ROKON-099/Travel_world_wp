@@ -1,1 +1,0 @@
-<div class="container footer-wrap"><div><?php bloginfo('name'); ?><p><?php bloginfo('description'); ?></p></div><?php wp_nav_menu(['theme_location'=>'footer','container'=>false,'fallback_cb'=>false]); ?><?php if(is_active_sidebar('footer-area'))dynamic_sidebar('footer-area'); ?><small>&copy; <?php echo esc_html(date('Y')); ?> <?php bloginfo('name'); ?></small></div>

@@ -1,0 +1,43 @@
+:root {
+
+    /* =========================
+       Colors
+       ========================= */
+
+    --color-primary-bg: #fefefd;
+    --color-secondary-bg: #efebe3;
+
+    --color-btn-bg: #179800;
+    --color-btn-text: #FFFFFF;
+
+    --color-heading: #131313;
+    --color-text: #727272;
+
+
+    /* =========================
+       Typography
+       ========================= */
+
+    --font-primary: "Work Sans", sans-serif;
+
+
+    /* =========================
+       Button
+       ========================= */
+
+    
+
+
+    /* =========================
+       Container
+       ========================= */
+
+    --container-width: 1200px;
+
+
+    /* =========================
+       Section
+       ========================= */
+
+    --section-padding: 80px;
+}

@@ -1,1 +1,0 @@
-<article <?php post_class('article'); ?>><h1><?php the_title(); ?></h1><p class="meta"><?php echo esc_html(get_the_date()); ?></p><?php if(has_post_thumbnail())the_post_thumbnail('large'); ?><div><?php the_content(); ?></div></article>

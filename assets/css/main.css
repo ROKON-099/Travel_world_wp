@@ -1,1 +1,25 @@
-.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;color:var(--cft-accent);font-weight:700}.btn{border-radius:999px;padding:12px 24px}.btn-primary{background:var(--cft-primary);border-color:var(--cft-primary)}.content-card,.feature-card{border:1px solid var(--cft-border);border-radius:var(--cft-radius);padding:20px;background:white}.content-card img{width:100%;object-fit:cover}.empty{text-align:center;padding:60px}
+/* =========================
+   Base
+   ========================= */
+
+@import url("./base/variables.css");
+@import url("./base/reset.css");
+@import url("./base/typography.css");
+
+
+/* =========================
+   Components
+   ========================= */
+
+@import url("./components/product.css");
+@import url("./components/header.css");
+@import url("./components/footer.css");
+@import url("./components/banner.css");
+@import url("./components/feature.css");
+@import url("./components/service.css");
+
+/* =========================
+   Pages
+   ========================= */
+
+@import url("./pages/home.css");

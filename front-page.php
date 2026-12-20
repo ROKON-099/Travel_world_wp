@@ -1,1 +1,8 @@
-<?php get_header(); cft_part('home/hero'); cft_part('home/intro'); cft_part('home/features'); cft_part('home/gallery'); cft_part('home/cta'); cft_part('home/posts'); get_footer(); ?>
+<?php get_header(); ?>
+
+<main id="primary" class="site-main">
+    <?php get_template_part( 'template-parts/home/banner' ); ?>
+
+</main>
+
+<?php get_footer(); ?>

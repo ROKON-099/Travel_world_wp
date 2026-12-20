@@ -1,1 +1,41 @@
-.site-footer{background:var(--cft-primary);color:#fff;padding:50px 0}.footer-wrap{display:grid;gap:25px}.footer-wrap a{color:#fff}.footer-wrap ul{list-style:none;padding:0;display:flex;gap:20px;flex-wrap:wrap}
+/* Social Media Circular Orange Icons */
+.site-footer .social-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #faa935 !important;
+    color: #ffffff !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.site-footer .social-icon i {
+    color: #ffffff !important;
+}
+
+.site-footer .social-icon:hover {
+    background-color: #e59420 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+/* Contact Info List */
+.site-footer .footer-contact li {
+    font-size: 15px;
+    color: #6e7074;
+}
+
+.site-footer .footer-contact strong {
+    color: #0b2727;
+    font-weight: 600;
+}
+
+.site-footer .footer-contact .contact-icon,
+.contact-icon {
+    color: #faa935 !important;
+    font-size: 16px;
+}

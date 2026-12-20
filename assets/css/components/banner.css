@@ -1,0 +1,111 @@
+.hero-banner {
+    font-family: 'Work Sans', sans-serif;
+}
+
+/* Yellow Pill Subtitle Badge (Island Moments Font) */
+.hero-banner .hero-badge {
+    background-color: #faa935;
+    color: #0b2727;
+    font-family: 'Island Moments', cursive;
+    font-size: 27px;
+    line-height: 1;
+}
+
+.hero-banner .hero-globe-icon {
+    width: 45px;
+    height: 45px;
+}
+
+/* Main Heading & Description */
+.hero-banner .hero-title {
+    font-size: 42px;
+    line-height: 1.25;
+    color: #0b2727;
+}
+
+.hero-banner .hero-title .text-highlight {
+    color: #faa935;
+}
+
+.hero-banner .hero-desc {
+    font-size: 15px;
+    line-height: 1.75;
+    max-width: 520px;
+}
+
+/* Right Side Staggered Media Cards */
+.hero-banner .hero-media-card {
+    height: 330px;
+    border: 1.5px solid #faa935;
+}
+
+/* Bottom Pill Search Bar */
+.hero-banner .hero-search-bar {
+    padding: 12px 16px 12px 28px;
+    border-radius: 50px;
+    box-shadow: 0 12px 35px rgba(17, 12, 46, 0.08);
+}
+
+.hero-banner .search-icon {
+    color: #ee6e6e;
+    font-size: 20px;
+}
+
+.hero-banner .search-label {
+    font-size: 15px;
+    color: #0b2727;
+}
+
+.hero-banner .search-input {
+    font-size: 13px;
+    color: #6e7074;
+}
+
+.hero-banner .search-input::placeholder {
+    color: #9fa2a6;
+}
+
+.hero-banner .search-input::-webkit-outer-spin-button,
+.hero-banner .search-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.hero-banner .search-divider {
+    height: 36px;
+}
+
+/* Search Submit Button */
+.hero-banner .search-submit-btn {
+    width: 46px;
+    height: 46px;
+    background-color: #faa935;
+    font-size: 17px;
+}
+
+.hero-banner .search-submit-btn:hover {
+    background-color: #e59420;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+    .hero-banner .hero-title {
+        font-size: 34px;
+    }
+    .hero-banner .hero-media-card {
+        height: 260px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hero-banner .hero-search-bar {
+        border-radius: 20px;
+        padding: 20px;
+    }
+    .hero-banner .search-submit-btn {
+        width: 100%;
+    }
+    .hero-banner .hero-media-card {
+        height: 200px;
+    }
+}

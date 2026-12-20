@@ -1,0 +1,1 @@
+// Modal enhancement scaffold; Bootstrap modal API is available.

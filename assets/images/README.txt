@@ -1,0 +1,1 @@
+Store Figma-exported image assets here. Keep filenames descriptive, e.g. hero-banner.webp, product-01.webp.

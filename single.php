@@ -1,0 +1,1 @@
+<?php get_header(); ?><div class="container py-5"><?php while(have_posts()):the_post();cft_part('content/article');if(comments_open()||get_comments_number())comments_template();endwhile; ?></div><?php get_footer(); ?>

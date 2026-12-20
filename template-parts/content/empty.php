@@ -1,0 +1,1 @@
+<div class="empty"><h2><?php esc_html_e('No content found','common-figma-theme'); ?></h2><p><?php esc_html_e('Try searching or return to the homepage.','common-figma-theme'); ?></p><?php get_search_form(); ?></div>

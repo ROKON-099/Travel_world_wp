@@ -1,0 +1,1 @@
+<form role="search" method="get" class="search-form" action="<?php echo esc_url(home_url('/')); ?>"><input type="search" name="s" value="<?php echo esc_attr(get_search_query()); ?>" placeholder="<?php esc_attr_e('Search…','common-figma-theme'); ?>"><button type="submit" aria-label="<?php esc_attr_e('Search','common-figma-theme'); ?>"><i class="bi bi-search"></i></button></form>

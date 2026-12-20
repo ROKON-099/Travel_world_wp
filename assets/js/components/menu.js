@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{let b=document.querySelector('.nav-toggle'),n=document.querySelector('.primary-menu');if(b&&n)b.addEventListener('click',()=>{let o=n.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false');});});

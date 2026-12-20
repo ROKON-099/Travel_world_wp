@@ -1,0 +1,1 @@
+// Accordion enhancement scaffold. Use Bootstrap accordion markup where needed.

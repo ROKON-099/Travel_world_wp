@@ -1,0 +1,1 @@
+window.CFT={q:(s,c=document)=>c.querySelector(s),qa:(s,c=document)=>c.querySelectorAll(s)};

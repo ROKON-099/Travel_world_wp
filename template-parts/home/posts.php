@@ -1,0 +1,1 @@
+<section class="container section"><h2><?php esc_html_e('Latest posts','common-figma-theme'); ?></h2><?php $q=new WP_Query(['posts_per_page'=>3]);if($q->have_posts()):echo '<div class="row g-4">';while($q->have_posts()):$q->the_post();cft_part('content/card');endwhile;echo '</div>';wp_reset_postdata();endif; ?></section>

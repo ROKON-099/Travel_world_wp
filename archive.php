@@ -1,0 +1,1 @@
+<?php get_header(); ?><div class="container py-5"><header><h1><?php the_archive_title(); ?></h1></header><?php if(have_posts()):while(have_posts()):the_post();cft_part('content/card');endwhile;the_posts_pagination();else:cft_part('content/empty');endif; ?></div><?php get_footer(); ?>

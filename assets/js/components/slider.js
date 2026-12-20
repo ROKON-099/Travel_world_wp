@@ -1,0 +1,1 @@
+// Slider scaffold. Integrate a slider library only if the Figma design requires one.

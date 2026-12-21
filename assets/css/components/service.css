@@ -1,54 +1,57 @@
-.title{
-    text-align: center;
-    margin: 10px;
+/* Optional: Cursive Google Font for "What we serve" */
+@import url('https://googleapis.com');
+
+.services-section {
+    font-family: 'Work Sans', sans-serif;
+}
+
+.services-subtitle {
+    font-family: 'Island Moments', cursive;
+    color: #ee6e6e;
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+
+.services-title {
+    font-size: 2rem; 
+    color: #0b2727;
+    line-height: 1.3;
 }
 
 
-
-.service-section { 
-    background-color: #efebe3; 
-    padding: 60px 0; 
-} 
-
-.service-container { 
-    display: flex; 
-    justify-content: space-between; 
-    gap: 20px; 
-    max-width: 1200px; 
-    margin: 0 auto; 
-    padding: 0 15px;
-} 
-
-.service-card { 
-    flex: 1; 
-    background-color: #ffffff; 
-    border: 1px solid #e0e0e0; 
-    border-radius: 8px; 
-    padding: 30px 24px; 
+.service-card {
+    background-color: #ffffff !important;
+    border-top: 0 !important;
+    border-left: 0 !important;
+    border-right: 1px solid #faa935 !important;
+    border-bottom: 1px solid #faa935 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03) !important;
     
-    /* কন্টেন্ট এবং লোগো সেন্টারে নেওয়ার মূল কোড */
-    display: flex;
-    flex-direction: column;
-    align-items: center; 
-    text-align: center; 
-} 
-
-.service-logo { 
-    height: auto; 
-    width: 60px; /* আপনার প্রয়োজন অনুযায়ী লোগোর সাইজ পরিবর্তন করতে পারেন */
-    margin-bottom: 20px; 
-    display: block;
+    /* আইকন এবং লেখাগুলোকে কার্ডের বামপাশে নেওয়ার জন্য */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
 }
 
-.card-title {
-    margin-bottom: 10px;
-    font-size: 1.25rem;
-    color: #333333;
+/* Circular orange icon container */
+.service-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #faa935;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.card-description {
-    color: #666666;
-    font-size: 0.95rem;
+
+.service-card-title {
+    font-size: 1.1rem;
+    color: #0b2727;
+}
+
+.service-card-text {
+    font-size: 0.9rem;
     line-height: 1.5;
-    margin: 0;
 }

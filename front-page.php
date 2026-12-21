@@ -2,7 +2,9 @@
 
 <main id="primary" class="site-main">
     <?php get_template_part( 'template-parts/home/banner' ); ?>
-
+    
 </main>
+<?php get_template_part( 'template-parts/home/service' ); ?>
+
 
 <?php get_footer(); ?>

@@ -9,5 +9,8 @@
 <?php get_template_part( 'template-parts/home/experience' ); ?>
 
 <?php get_template_part( 'template-parts/home/gallery' ); ?>
+<?php get_template_part( 'template-parts/home/testimonial' ); ?>
+<?php get_template_part( 'template-parts/home/newsletter' ); ?>
+
 
 <?php get_footer(); ?>

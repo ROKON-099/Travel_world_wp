@@ -1,0 +1,55 @@
+/* Newsletter Section Styling */
+.newsletter-section {
+    background-color: #CAE5F4;
+}
+
+.newsletter-title {
+    color: #0B2727;
+    font-size: 2rem;
+    line-height: 1.35;
+}
+
+.newsletter-form {
+    max-width: 520px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.newsletter-form input::placeholder {
+    color: #999999;
+    font-size: 0.95rem;
+}
+
+.newsletter-btn {
+    background-color: #FAA935;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    flex-shrink: 0;
+}
+
+.newsletter-btn:hover {
+    background-color: #e59624;
+    color: #ffffff;
+}
+
+.newsletter-text {
+    color: #0B2727;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 520px;
+}
+
+.newsletter-img img {
+    max-height: 360px;
+    object-fit: contain;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 991px) {
+    .newsletter-section {
+        padding-bottom: 0 !important; /* মোবাইলেও ছবি নিচের বর্ডারের সাথে লেগে থাকবে */
+    }
+    .newsletter-title {
+        font-size: 1.6rem;
+    }
+}

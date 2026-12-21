@@ -3,6 +3,20 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
+function travelbd_theme_setup() {
+    // WordPress ড্যাশবোর্ডে Menus অপশন চালু করার জন্য
+    add_theme_support( 'menus' );
+
+    // Header এবং Footer মেনু লোকেশন রেজিস্টার করার জন্য
+    register_nav_menus( array(
+        'primary_menu' => __( 'Primary Menu (Navbar)', 'travelbd' ),
+        'footer_menu'  => __( 'Footer Menu', 'travelbd' ),
+    ) );
+}
+add_action( 'after_setup_theme', 'travelbd_theme_setup' );
+
+
+
 // 1. Theme Setup
 function my_theme_setup() {
     add_theme_support( 'title-tag' );

@@ -1,0 +1,60 @@
+/* Common Page Banner (About Us, Tours etc.) */
+.common-banner {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.banner-title {
+    font-size: 2.5rem;
+    letter-spacing: 0.5px;
+}
+
+.banner-title .highlight-text {
+    color: #FAA935;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 767px) {
+    .common-banner {
+        height: 220px;
+    }
+    .banner-title {
+        font-size: 1.9rem;
+    }
+}
+/* Who We Are & Our Mission Section */
+.about-heading {
+    color: #0B2727;
+    font-size: 1.85rem;
+}
+
+.about-heading .highlight-text {
+    color: #FAA935;
+}
+
+.about-desc {
+    color: #6E7074;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    max-width: 500px;
+}
+
+.about-img-box img {
+    width: 100%;
+    max-width: 520px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 767px) {
+    .about-heading {
+        font-size: 1.5rem;
+    }
+    .about-img-box img {
+        height: 260px;
+    }
+}

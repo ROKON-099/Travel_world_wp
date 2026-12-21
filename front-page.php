@@ -5,6 +5,8 @@
     
 </main>
 <?php get_template_part( 'template-parts/home/service' ); ?>
+<?php get_template_part( 'template-parts/home/feature' ); ?>
+<?php get_template_part( 'template-parts/home/experience' ); ?>
 
 
 <?php get_footer(); ?>

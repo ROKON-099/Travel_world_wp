@@ -1,0 +1,40 @@
+.experience-section {
+    font-family: 'Work Sans', sans-serif;
+}
+
+.experience-badge {
+    background-color: #faa935;
+    font-family: 'Island Moments', cursive;
+    font-size: 1.5rem;
+    color: #0b2727;
+    line-height: 1;
+}
+
+.experience-title {
+    font-size: 2.1rem;
+    color: #0b2727;
+    line-height: 1.3;
+}
+
+.experience-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Orange Square Stat Boxes */
+.stat-box {
+    width: 70px;
+    height: 70px;
+    background-color: #faa935;
+    font-size: 1.15rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-item:hover .stat-box {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(250, 169, 53, 0.35);
+}
+
+.stat-label {
+    font-size: 0.85rem;
+}

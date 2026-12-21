@@ -1,0 +1,49 @@
+/* Gallery Badge & Title */
+.gallery-badge {
+    background-color: #FAA935;
+    color: #0B2727;
+    font-family: 'Island Moments', cursive, sans-serif; /* Figma-এর কার্সিভ ফন্টের মতো লুক দিতে */
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding: 2px 18px;
+    border-radius: 50px;
+}
+
+.gallery-title {
+    color: #0B2727;
+    font-size: 1.85rem;
+}
+
+/* Gallery Image Cards */
+.gallery-item {
+    border-radius: 14px;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 767px) {
+    .gallery-tall {
+        height: 230px;
+    }
+    .gallery-medium {
+        height: 190px;
+    }
+    .gallery-short {
+        height: 150px;
+    }
+}

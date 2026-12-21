@@ -8,5 +8,6 @@
 <?php get_template_part( 'template-parts/home/feature' ); ?>
 <?php get_template_part( 'template-parts/home/experience' ); ?>
 
+<?php get_template_part( 'template-parts/home/gallery' ); ?>
 
 <?php get_footer(); ?>

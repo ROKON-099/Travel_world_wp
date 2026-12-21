@@ -1,8 +1,4 @@
-<?php
-/**
- * Template part for displaying the Services section
- */
-?>
+
 
 <section class="services-section bg-white py-5">
     <div class="container">
@@ -63,3 +59,4 @@
         </div>
     </div>
 </section>
+

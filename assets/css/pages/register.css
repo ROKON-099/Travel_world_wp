@@ -1,0 +1,26 @@
+/* Register পেজের টাইটেল ও সাবটাইটেল */
+.tw-register-title {
+    color: #FFA726;
+    font-weight: 700;
+    font-size: 1.85rem;
+    letter-spacing: 0.5px;
+}
+
+.tw-terms-text {
+    font-size: 0.72rem;
+}
+
+/* Register ফর্মের প্রস্থ */
+.tw-login-right .tw-reg-form {
+    max-width: 380px;
+}
+
+.tw-plane-combined-img {
+    position: absolute;
+    top: -95px;
+    left: calc(100% - 130px); /* প্লেনটি Welcome-এর 'm' ও 'e'-এর ওপরে বসবে */
+    width:405px;
+    max-width: none !important;
+    pointer-events: none;
+    z-index: 5;
+}

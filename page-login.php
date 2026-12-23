@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 
 <!-- মেইন র‍্যাপার -->
-<div class="tw-login-wrapper position-relative py-5 bg-white">
+<div class="tw-login-wrapper position-relative  bg-white">
     
     <!-- Bootstrap Container (হেডারের সাথে ১০০% অ্যালাইনড) -->
     <div class="container">

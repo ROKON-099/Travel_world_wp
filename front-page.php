@@ -13,4 +13,8 @@
 <?php get_template_part( 'template-parts/home/newsletter' ); ?>
 
 
+
+
+
 <?php get_footer(); ?>
+

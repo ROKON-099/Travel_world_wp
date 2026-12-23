@@ -1,0 +1,194 @@
+/* মেইন র‍্যাপার */
+.tw-login-wrapper {
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* কার্ড ও হেডারের বাম-ডান অ্যালাইনমেন্ট ১০০% সমান */
+.tw-login-card {
+    width: 100%;
+    min-height: 662px;
+    background: #ffffff;
+    border-radius: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+.tw-login-left img {
+    min-height: 662px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+/* কন্টেইনারের ভেতরে Welcome-এর ওপরে প্লেন */
+.tw-welcome-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.tw-welcome-title {
+    color: #FFA726;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.tw-plane-img {
+    position: absolute;
+  top:-20px;
+  left:115px;
+
+    pointer-events: none;
+    z-index: 5;
+}
+
+.tw-dotted-line-outer {
+    position: absolute;
+    top: 120px;
+    left: calc(50% + 525px); /* স্ক্রিনের মাঝখান থেকে প্লেনের লেজের ঠিক পজিশনে লক করা হলো */
+    pointer-events: none;
+    z-index: 4;
+}
+
+
+
+/*
+.tw-dotted-line-outer {
+    position: absolute;
+    top: 120px; /* প্লেনের লেজের সাথে সমান উচ্চতায় 
+    right:35px;
+    pointer-events: none;
+    z-index: 4;
+}
+*/
+
+
+.tw-login-right form,
+.tw-divider {
+    max-width: 360px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tw-input {
+    border: 1px solid #FFD180;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.9rem;
+}
+
+.tw-input:focus {
+    border-color: #FFA726;
+    box-shadow: 0 0 0 0.2rem rgba(255, 167, 38, 0.2);
+}
+
+.tw-forgot-link {
+    color: #FFB74D;
+    font-size: 0.8rem;
+    text-decoration: none;
+}
+
+.tw-login-btn {
+    background-color: #FFA726;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 11px;
+    border-radius: 8px;
+    border: none;
+    transition: 0.3s;
+}
+
+.tw-login-btn:hover {
+    background-color: #FB8C00;
+    color: #ffffff;
+}
+
+/* OR ডিভাইডার ও সোশ্যাল বাটন */
+.tw-divider {
+    position: relative;
+}
+
+.tw-divider::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #FFE0B2;
+    z-index: 1;
+}
+
+.tw-divider span {
+    background: #ffffff;
+    padding: 0 14px;
+    color: #FFA726;
+    font-size: 0.85rem;
+    position: relative;
+    z-index: 2;
+}
+
+.tw-social-btn {
+    width: 52px;
+    height: 38px;
+    border: 1px solid #FFE0B2;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.tw-social-btn:hover {
+    background-color: #FFF8E1;
+}
+
+.tw-register-link {
+    color: #FFA726;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* নিচের ল্যান্ডমার্ক ভেক্টর */
+.tw-bottom-landmarks {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+}
+
+
+
+/* কার্ডের overflow ওপেন রাখা যেন ডটেড লাইন কার্ডের বাইরে যেতে পারে */
+.tw-login-card,
+.tw-login-card .row,
+.tw-login-right {
+    overflow: visible !important;
+}
+
+.tw-welcome-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* একত্রিত প্লেন + ডটেড লাইন ইমেজ */
+.tw-plane-combined-img {
+    position: absolute;
+    top: -95px;
+    left: calc(100% - 60px); /* প্লেনটি Welcome-এর 'm' ও 'e'-এর ওপরে বসবে */
+    width:405px;
+    max-width: none !important;
+    pointer-events: none;
+    z-index: 5;
+}
+
+
+/* সাধারণ ল্যাপটপ (1200px - 1399px) */
+@media (max-width: 1399px) {
+    .tw-dotted-line-outer {
+        left: calc(50% + 435px);
+    }
+}
